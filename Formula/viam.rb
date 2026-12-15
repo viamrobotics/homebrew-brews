@@ -1,8 +1,8 @@
 class Viam < Formula
   desc "CLI for managing robots, orgs, etc. (See viam-server for running a robot)"
   homepage "https://docs.viam.com/cli/"
-  url "https://github.com/viamrobotics/rdk/archive/refs/tags/v1.19.0.tar.gz"
-  sha256 "b7b98aba0a6480170a6ddba896229c04a0d74c29a920ce2581853ce677762efb"
+  url "https://github.com/viamrobotics/rdk/archive/refs/tags/v1.20.0.tar.gz"
+  sha256 "84243da1e65b5311426706bd2dc15b57ee9969213d3a41f44e63ed215e5a2c34"
   license "AGPL-3.0"
   head "https://github.com/viamrobotics/rdk.git", branch: "main"
 
