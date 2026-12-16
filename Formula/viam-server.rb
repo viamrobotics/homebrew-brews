@@ -1,8 +1,8 @@
 class ViamServer < Formula
   desc "Main server application of the viam robot development kit (RDK)"
   homepage "https://www.viam.com/"
-  url "https://github.com/viamrobotics/rdk/archive/refs/tags/v1.20.0.tar.gz"
-  sha256 "84243da1e65b5311426706bd2dc15b57ee9969213d3a41f44e63ed215e5a2c34"
+  url "https://github.com/viamrobotics/rdk/archive/refs/tags/v1.20.1.tar.gz"
+  sha256 "cfb9b489728670a7a192c4dfd696f71485bd2b30fc5d82f3b4ed920eaab20042"
   license "AGPL-3.0"
   head "https://github.com/viamrobotics/rdk.git", branch: "main"
 
