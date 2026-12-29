@@ -13,10 +13,10 @@ class Viam < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/viamrobotics/brews"
-    rebuild 46
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "a50a484fe66513d219650dee7d861ef86057f8bc21940022f074c7052e0c1bc6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "ddda235ebfd08aa3ebdd4f155c2ef3d54532329c045b5a87f2edaac6d1b1acc8"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "f8deae5c229e0a73de29fcf4ce1a96a7fa484e55eacb84364155735b5429905b"
+    rebuild 47
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "6cc10bbee4cba6371ab71ca112a9f1ace5896b24e4a8846461f3c7d1473180a6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "27812b8cb328e7f98fc914e0e84c9c80b56bd6c47c5d724e328f31348672eb9a"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "f33e238997f07a658e13bbeb29bf6cc7270dde717af6186723a85325df280de7"
   end
 
   depends_on "go" => :build
